@@ -26,10 +26,11 @@ Programação • Redes • Cibersegurança
 </pre>
 
 
-
-
-
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vikTrafa&show_icons=true&theme=tokyonight"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikTrafa&layout=compact&theme=tokyonight"/>
+  <a href="https://github.com/vikTrafa">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vikTrafa&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/vikTrafa">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikTrafa&layout=compact&theme=tokyonight" alt="Top Languages" />
+  </a>
 </div>
