@@ -1,49 +1,99 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=007BFF&center=true&vCenter=true&width=650&lines=Opa,+eu+sou+o+Vitor!;Desenvolvedor+Backend+em+formacao;Java+%7C+Spring+Boot+%7C+Dart+%7C+Flutter" alt="Texto animado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=007BFF&center=true&vCenter=true&width=650&lines=Opa,+eu+sou+o+Vitor!;Desenvolvedor+FullStack;Java+%7C+Python+%7C+Dart+%7C+JS" alt="Texto animado" />
 </div>
 
-## Sobre mim
+---
 
-Estudante de Análise e Desenvolvimento de Sistemas na UnP, com foco em desenvolvimento Backend e Fullstack.
+## Tech Stack
 
-Atualmente estudo principalmente Java, Spring Boot, Dart e Flutter, criando projetos próprios para praticar integração entre backend, banco de dados e interfaces modernas.
+**Programming Languages**
 
-Também tenho interesse em cibersegurança, redes e organização de sistemas.
+<a href="https://skills.syvixor.com">
+  <img src="https://skills.syvixor.com/api/icons?i=java,dart,python,javascript,sql" />
+</a>
 
-## Tecnologias
+**Frameworks**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<a href="https://skills.syvixor.com">
+  <img src="https://skills.syvixor.com/api/icons?i=spring,flutter,react" />
+</a>
 
-## Projeto atual
+**Database**
 
-### LibTeca
+<a href="https://skills.syvixor.com">
+  <img src="https://skills.syvixor.com/api/icons?i=postgresql,mysql,sqlite" />
+</a>
+
+**Hosting providers / Infrastructure**
+
+<a href="https://skills.syvixor.com">
+  <img src="https://skills.syvixor.com/api/icons?i=amazonwebservices" />
+</a>
+
+**Editors / IDEs**
+
+<a href="https://skills.syvixor.com">
+  <img src="https://skills.syvixor.com/api/icons?i=visualstudiocode,visualstudio" />
+</a>
+
+**Tools & Version Control**
+
+<a href="https://skills.syvixor.com">
+  <img src="https://skills.syvixor.com/api/icons?i=git,github" />
+</a>
+
+---
+
+## GitHub Stats
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=AltDevv&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AltDevv&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+## Featured Projects
+
+### 📚 LibTeca
 
 Sistema de biblioteca desenvolvido como projeto de estudo, com backend em Java/Spring Boot e frontend em Flutter.
 
-Objetivos do projeto:
+- API REST com Spring Boot
+- Integração entre JS e backend Java
+- MySQL ou SQLite como banco de dados
+- Arquitetura organizada em camadas
+- Interface moderna e funcional
 
-- Criar uma API REST com Spring Boot
-- Integrar Flutter com backend Java
-- Usar PostgreSQL como banco de dados
-- Organizar o projeto em camadas
-- Construir uma interface moderna e apresentável
+---
 
-## Status do Sistema
+## Terminal
 
 ```text
 ┌──(vitor@github)-[~]
 └─$ whoami
-Estudante de ADS | Backend Developer em formação
+
+Estudante de ADS | FullStack Developer em formação
 
 ┌──(vitor@github)-[~]
 └─$ focus
-Java • Spring Boot • Flutter • Dart • PostgreSQL
+
+Java • Spring Boot • Dart • Flutter • Python • PostgreSQL
+
+┌──(vitor@github)-[~]
+└─$ interests
+
+Backend • Fullstack • Cybersecurity • Networking
 
 ┌──(vitor@github)-[~]
 └─$ current_project
+
 LibTeca
+
+┌──(vitor@github)-[~]
+└─$ echo "Always learning..."
+```
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=AltDevv&color=007BFF&style=flat-square&label=PROFILE+VIEWS" />
+</div>
