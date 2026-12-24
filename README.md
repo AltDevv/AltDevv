@@ -9,7 +9,7 @@
 **Programming Languages**
 
 <a href="https://skills.syvixor.com">
-  <img src="https://skills.syvixor.com/api/icons?i=java,dart,python,javascript,sql" />
+  <img src="https://skills.syvixor.com/api/icons?i=java,dart,python,javascript,php,sql" />
 </a>
 
 **Frameworks**
@@ -30,10 +30,16 @@
   <img src="https://skills.syvixor.com/api/icons?i=amazonwebservices" />
 </a>
 
+**Operating Systems**
+
+<a href="https://skills.syvixor.com">
+  <img src="https://skills.syvixor.com/api/icons?i=linux,windows" />
+</a>
+
 **Editors / IDEs**
 
 <a href="https://skills.syvixor.com">
-  <img src="https://skills.syvixor.com/api/icons?i=visualstudiocode,visualstudio" />
+  <img src="https://skills.syvixor.com/api/icons?i=visualstudiocode,visualstudio,intellijidea" />
 </a>
 
 **Tools & Version Control**
