@@ -63,7 +63,7 @@
 
 ### 📚 LibTeca
 
-Sistema de biblioteca desenvolvido como projeto de estudo, com backend em Java/Spring Boot e frontend em Flutter.
+Sistema de biblioteca desenvolvido como projeto de estudo, com backend em Java/Spring Boot e frontend em Html, Css e JS.
 
 - API REST com Spring Boot
 - Integração entre JS e backend Java
